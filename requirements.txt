@@ -1,0 +1,15 @@
+# Validated together on Windows / Python 3.12. Re-audit and test before updates.
+pip==26.2.1
+playwright==1.62.0
+pywinauto==0.6.9
+openpyxl==3.1.5
+cryptography==50.0.1
+pywin32==311
+cffi==2.1.1
+comtypes==1.4.16
+et_xmlfile==2.0.0
+greenlet==3.5.5
+pycparser==3.0
+pyee==13.0.1
+six==1.17.0
+typing_extensions==4.16.0

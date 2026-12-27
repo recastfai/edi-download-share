@@ -1,0 +1,14 @@
+.env
+.env.*
+*.pfx
+*.p12
+gui_config.json
+clients_comwel.txt
+comwel_not_enrolled.txt
+log.txt
+chrome-profile*/
+*chrome-profile*/
+downloads/
+__pycache__/
+.venv/
+runtime/
